@@ -1,0 +1,15 @@
+body{
+    font-family: sans-serif; background: #f0f0f0; padding: 50px;
+}
+
+form {
+    background: white; padding: 20px; border-radius: 10px; box-shadow: 0 2px 10px rgba(0,0,0,0.1); width: 300px;
+}
+
+input, select {
+    width: 100%; padding: 10px; margin: 10px 0; border: 1px solid #ccc; border-radius: 5px; box-sizing: border-box;
+}
+
+#resultado {
+    font-size: 1.5rem; font-weight: bold; color: #2e7d32; margin-top: 10px;
+}
